@@ -1,0 +1,203 @@
+{
+  "classInfo": {
+    "namaKelas": "XI SAINTEK 1",
+    "namaSekolah": "MAN 2 BANYUWANGI",
+    "tahunAjaran": "2026/2027",
+    "waliKelas": "SARI YANTI NINGRUM, S.Pd",
+    "ketuaKelas": "Fiana Isabilah",
+    "motto": "Maju Bermutu Mendunia",
+    "deskripsi": "Kelas XI SAIINTEK 1 adalah keluarga kecil yang penuh semangat, saling mendukung, dan selalu berusaha menjadi yang terbaik."
+  },
+  "photos": [],
+  "jadwalPelajaran": {
+    "Senin": [
+      {
+        "mapel": "Matematika",
+        "guru": "Pak Budi",
+        "jam": "07.00 - 08.30"
+      },
+      {
+        "mapel": "Fisika",
+        "guru": "Ibu Dewi",
+        "jam": "08.30 - 10.00"
+      }
+    ],
+    "Selasa": [
+      {
+        "mapel": "Kimia",
+        "guru": "Pak Andi",
+        "jam": "07.00 - 08.30"
+      },
+      {
+        "mapel": "Biologi",
+        "guru": "Ibu Rina",
+        "jam": "08.30 - 10.00"
+      },
+      {
+        "mapel": "Bahasa Inggris",
+        "guru": "Pak Joko",
+        "jam": "10.15 - 11.45"
+      }
+    ],
+    "Rabu": [
+      {
+        "mapel": "Matematika",
+        "guru": "Pak Budi",
+        "jam": "07.00 - 08.30"
+      },
+      {
+        "mapel": "Ekonomi",
+        "guru": "Ibu Maya",
+        "jam": "08.30 - 10.00"
+      },
+      {
+        "mapel": "Sejarah",
+        "guru": "Pak Rudi",
+        "jam": "10.15 - 11.45"
+      }
+    ],
+    "Kamis": [
+      {
+        "mapel": "Fisika",
+        "guru": "Ibu Dewi",
+        "jam": "07.00 - 08.30"
+      },
+      {
+        "mapel": "Kimia",
+        "guru": "Pak Andi",
+        "jam": "08.30 - 10.00"
+      },
+      {
+        "mapel": "PJOK",
+        "guru": "Pak Eko",
+        "jam": "10.15 - 11.45"
+      }
+    ],
+    "Jumat": [
+      {
+        "mapel": "Biologi",
+        "guru": "Ibu Rina",
+        "jam": "07.00 - 08.30"
+      },
+      {
+        "mapel": "Bahasa Indonesia",
+        "guru": "Ibu Sari",
+        "jam": "08.30 - 10.00"
+      },
+      {
+        "mapel": "Seni Budaya",
+        "guru": "Ibu Tari",
+        "jam": "10.15 - 11.00"
+      }
+    ]
+  },
+  "jadwalPiket": [
+    {
+      "hari": "Senin",
+      "anggota": "Alya, Bima, Citra, Dandi"
+    },
+    {
+      "hari": "Selasa",
+      "anggota": "Eka, Fajar, Gita, Hadi"
+    },
+    {
+      "hari": "Rabu",
+      "anggota": "Intan, Joko, Kiki, Lala"
+    },
+    {
+      "hari": "Kamis",
+      "anggota": "Mira, Nando, Oka, Putri"
+    },
+    {
+      "hari": "Jumat",
+      "anggota": "Raka, Sinta, Tono, Umi"
+    }
+  ],
+  "anggota": [
+    {
+      "nama": "Fiana Isabilah",
+      "nis": "2401",
+      "jabatan": "Ketua Kelas",
+      "foto": ""
+    },
+    {
+      "nama": "Iqbal Budi Rusliansyah",
+      "nis": "2402",
+      "jabatan": "Wakil Ketua",
+      "foto": ""
+    },
+    {
+      "nama": "Hayfa azqia zizi",
+      "nis": "2403",
+      "jabatan": "Sekretaris",
+      "foto": ""
+    },
+    {
+      "nama": "Briliana Gritiasari",
+      "nis": "2404",
+      "jabatan": "Bendahara",
+      "foto": ""
+    },
+    {
+      "nama": "Dandi Maulana",
+      "nis": "2405",
+      "jabatan": "Anggota",
+      "foto": ""
+    },
+    {
+      "nama": "Eka Putri",
+      "nis": "2406",
+      "jabatan": "Anggota",
+      "foto": ""
+    },
+    {
+      "nama": "Fajar Ramadhan",
+      "nis": "2407",
+      "jabatan": "Anggota",
+      "foto": ""
+    },
+    {
+      "nama": "Gita Lestari",
+      "nis": "2408",
+      "jabatan": "Anggota",
+      "foto": ""
+    },
+    {
+      "nama": "Hadi Wijaya",
+      "nis": "2409",
+      "jabatan": "Anggota",
+      "foto": ""
+    },
+    {
+      "nama": "Intan Permata",
+      "nis": "2410",
+      "jabatan": "Anggota",
+      "foto": ""
+    }
+  ],
+  "struktur": {
+    "waliKelas": "SARI YANTI NINGRUM, S.Pd",
+    "ketuaKelas": "Fiana Isabillah",
+    "wakilKetua": "Iqbal Budi Rusliansyah",
+    "sekretaris": "Hayfa Azqia Zizi",
+    "bendahara": "Briliana Gritiasari",
+    "seksiSeksi": [
+      {
+        "nama": "Seksi Kebersihan",
+        "anggota": "Dandi, Eka"
+      },
+      {
+        "nama": "Seksi Keamanan",
+        "anggota": "Fajar, Gita"
+      },
+      {
+        "nama": "Seksi Kesehatan",
+        "anggota": "Hadi, Intan"
+      },
+      {
+        "nama": "Seksi Humas",
+        "anggota": "Raka, Putri"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+data/admin.hash
+.env
+npm-debug.log*
+.DS_Store

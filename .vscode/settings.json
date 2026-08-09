@@ -1,0 +1,23 @@
+{
+  "css.lint.unknownProperties": "ignore",
+  "css.lint.validProperties": [
+    "scrollbar-width",
+    "scrollbar-color",
+    "backdrop-filter",
+    "-webkit-backdrop-filter",
+    "aspect-ratio",
+    "place-items",
+    "place-content",
+    "inset",
+    "gap",
+    "object-fit"
+  ],
+  "css.lint.compatibleVendorPrefixes": "ignore",
+  "css.lint.propertyIgnoredDueToDisplay": "ignore",
+  "css.lint.duplicateProperties": "ignore",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  }
+}

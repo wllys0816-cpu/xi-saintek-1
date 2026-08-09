@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XI SAINTEK 1</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR (persis Netflix) ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#beranda" class="brand">KELAS</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="active">Beranda</a></li>
+        <li><a href="#jadwal">Jadwal</a></li>
+        <li><a href="#piket">Piket</a></li>
+        <li><a href="#anggota">Anggota</a></li>
+        <li><a href="#struktur">Struktur</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button class="nav-icon" id="btnAdminNav" title="Admin" aria-label="Admin">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </button>
+        <div class="profile" id="profileBtn" title="Profil">
+          <div class="profile-avatar">XII</div>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / FEATURED (persis Netflix) ===== -->
+  <header id="beranda" class="hero">
+    <div class="hero-backdrop">
+      <div class="hero-fade-left"></div>
+      <div class="hero-fade-bottom"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-featured-tag">🌟 FEATURED · <span id="heroTahun">2025/2026</span></p>
+      <h1 class="hero-title reveal">Kelas <span class="grad-text" id="heroNama">XII IPA 1</span></h1>
+      <div class="hero-meta">
+        <span class="badge-match">98% COCOK</span>
+        <span class="badge-year" id="heroTahun2">2025/26</span>
+        <span class="badge-hd">HD</span>
+      </div>
+      <p class="hero-desc" id="heroMotto">"Berani Bermimpi, Rajin Beraksi"</p>
+      <p class="hero-sub" id="heroDeskripsi">Keluarga kecil yang penuh semangat, saling mendukung, dan selalu berusaha menjadi yang terbaik. Tonton perjalanan kami setiap hari!</p>
+      <div class="hero-actions">
+        <a href="#jadwal" class="btn btn-play">▶ Putar</a>
+        <a href="#galeri" class="btn btn-info">ⓘ Selengkapnya</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong id="statAnggota">—</strong><span>Anggota</span></div>
+        <div class="stat"><strong id="statMapel">—</strong><span>Mapel</span></div>
+        <div class="stat"><strong id="statFoto">—</strong><span>Foto</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ROW: JADWAL PELAJARAN ===== -->
+    <section id="jadwal" class="row">
+      <div class="row-head">
+        <h2 class="row-title">Jadwal Pelajaran</h2>
+        <span class="row-arrows">
+          <button class="row-arrow" data-scroll="scheduleRow" dir="-1" aria-label="Gulir kiri">‹</button>
+          <button class="row-arrow" data-scroll="scheduleRow" dir="1" aria-label="Gulir kanan">›</button>
+        </span>
+      </div>
+      <div class="tabs" id="dayTabs" role="tablist"></div>
+      <div class="row-scroll" id="scheduleRow">
+        <div class="schedule-board" id="scheduleContent"></div>
+      </div>
+    </section>
+
+    <!-- ===== ROW: JADWAL PIKET ===== -->
+    <section id="piket" class="row">
+      <div class="row-head">
+        <h2 class="row-title">Jadwal Piket</h2>
+        <span class="row-arrows">
+          <button class="row-arrow" data-scroll="piketRow" dir="-1" aria-label="Gulir kiri">‹</button>
+          <button class="row-arrow" data-scroll="piketRow" dir="1" aria-label="Gulir kanan">›</button>
+        </span>
+      </div>
+      <div class="row-scroll" id="piketRow">
+        <div class="piket-grid" id="piketGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== ROW: ANGGOTA ===== -->
+    <section id="anggota" class="row">
+      <div class="row-head">
+        <h2 class="row-title">Anggota Kelas</h2>
+        <span class="row-arrows">
+          <button class="row-arrow" data-scroll="memberRow" dir="-1" aria-label="Gulir kiri">‹</button>
+          <button class="row-arrow" data-scroll="memberRow" dir="1" aria-label="Gulir kanan">›</button>
+        </span>
+      </div>
+      <div class="row-scroll" id="memberRow">
+        <div class="member-grid" id="memberGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== ROW: STRUKTUR ===== -->
+    <section id="struktur" class="row">
+      <div class="row-head">
+        <h2 class="row-title">Struktur Kelas</h2>
+      </div>
+      <div class="struktur-board" id="strukturBoard"></div>
+    </section>
+
+    <!-- ===== ROW: GALERI ===== -->
+    <section id="galeri" class="row">
+      <div class="row-head">
+        <h2 class="row-title">Galeri Foto</h2>
+        <span class="row-arrows">
+          <button class="row-arrow" data-scroll="galleryRow" dir="-1" aria-label="Gulir kiri">‹</button>
+          <button class="row-arrow" data-scroll="galleryRow" dir="1" aria-label="Gulir kanan">›</button>
+        </span>
+      </div>
+      <div class="row-scroll" id="galleryRow">
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+      <div id="galleryEmpty" class="gallery-empty hidden">
+        <div class="ge-emoji">📸</div>
+        <p>Belum ada foto. Admin bisa mengunggah momen kelas di sini!</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (persis Netflix) ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-social">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.7V12h2.7V9.8c0-2.7 1.6-4.2 4-4.2 1.2 0 2.4.2 2.4.2v2.6h-1.3c-1.3 0-1.7.8-1.7 1.7V12h2.9l-.5 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M23 4.9c-.8.4-1.7.6-2.6.8a4.5 4.5 0 0 0 2-2.5c-.9.5-1.8.9-2.9 1.1a4.5 4.5 0 0 0-7.7 4.1A12.8 12.8 0 0 1 2.9 3.5a4.5 4.5 0 0 0 1.4 6 4.5 4.5 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1.2 18.2a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8v-.6c.9-.6 1.7-1.4 2.1-2.3z"/></svg>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.6 8.2c-.2-1.9-1-3.5-2.9-3.7C16.5 4.2 14.3 4 12 4s-4.5.2-6.7.5C3.4 4.7 2.6 6.3 2.4 8.2 2.2 10.1 2.2 12 2.2 12s0 1.9.2 3.8c.2 1.9 1 3.5 2.9 3.7 2.2.3 4.4.5 6.7.5s4.5-.2 6.7-.5c1.9-.2 2.7-1.8 2.9-3.7.2-1.9.2-3.8.2-3.8s0-1.9-.2-3.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 22 12 10 10 0 0 0 12 2z"/></svg>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <a href="#beranda">Beranda</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#jadwal">Jadwal</a>
+        </div>
+        <div class="footer-col">
+          <a href="#anggota">Anggota</a>
+          <a href="#piket">Piket</a>
+          <a href="#struktur">Struktur</a>
+        </div>
+      <div class="footer-col">
+        <button class="footer-link-btn" id="btnAdminFooter">Login Admin</button>
+        <span>XI SAINTEK 1</span>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 XI SAINTEK 1 · Dibuat untuk keluarga kelas.</div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL LOGIN ===== -->
+  <div class="modal-overlay hidden" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" data-close>✕</button>
+      <div class="modal-logo">KELAS</div>
+      <h3>Masuk</h3>
+      <p class="modal-sub">Masukkan password admin untuk mengelola kelas.</p>
+      <form id="loginForm">
+        <input type="password" id="loginPass" placeholder="Password admin" autocomplete="current-password" required />
+        <button type="submit" class="btn btn-play btn-block">Masuk</button>
+      </form>
+      <p id="loginError" class="login-error hidden">Password salah, coba lagi.</p>
+    </div>
+  </div>
+
+  <!-- ===== MODAL ADMIN PANEL ===== -->
+  <div class="modal-overlay hidden" id="adminModal">
+    <div class="modal modal-wide">
+      <button class="modal-close" data-close>✕</button>
+      <div class="modal-logo small">KELAS</div>
+      <h3>Panel Admin</h3>
+      <p class="modal-sub">Kelola data kelas, foto, dan informasi kelas.</p>
+
+      <div class="admin-tabs" id="adminTabs">
+        <button class="atab active" data-tab="info">Info Kelas</button>
+        <button class="atab" data-tab="jadwal">Jadwal</button>
+        <button class="atab" data-tab="piket">Piket</button>
+        <button class="atab" data-tab="anggota">Anggota</button>
+        <button class="atab" data-tab="struktur">Struktur</button>
+        <button class="atab" data-tab="upload">Foto</button>
+      </div>
+
+      <div class="admin-body" id="adminBody"></div>
+
+      <div class="admin-footer">
+        <button class="btn btn-ghost" id="btnLogout">Keluar</button>
+        <button class="btn btn-play" id="btnSaveAll">💾 Simpan Semua</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox hidden" id="lightbox">
+    <button class="lightbox-close" id="lbClose">✕</button>
+    <img id="lbImg" src="" alt="Foto" />
+    <p id="lbCaption"></p>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
